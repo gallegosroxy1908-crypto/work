@@ -11,8 +11,8 @@
 export default {
   // ─── TODO 1: nombre y placa ────────────────────────────────────────────────
   // Ponle nombre a tu detective y elige un número de placa (lo verás en el ranking).
-  nombre: "Detective Sin Nombre",
-  placa: "000",
+  nombre: "ROXANA",
+  placa: "1908",
 
   // ─── TODO 2: personalidad (prompt de sistema) ──────────────────────────────
   // Así piensa y habla tu agente. El "prompt de sistema" son las instrucciones
