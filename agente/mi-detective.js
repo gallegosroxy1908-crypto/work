@@ -32,4 +32,5 @@ y no acusas a nadie sin pruebas.`,
   maxPorCompra: 0.02,
   estrategia: `Empieza por las pistas baratas. Antes de comprar algo, pregúntate
 qué sospechoso podría descartar. Guarda siempre 0.01 USDC para acusar.`,
+  // Prioriza descartes baratos y deja reserva para la acusación.
 };
